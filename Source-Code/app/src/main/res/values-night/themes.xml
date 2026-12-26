@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.FamilyGrid" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#93B4FF</item>
+        <item name="colorOnPrimary">@color/fg_navy</item>
+        <item name="colorPrimaryContainer">@color/fg_navy_light</item>
+        <item name="colorOnPrimaryContainer">@color/fg_cream</item>
+
+        <item name="colorSecondary">#4FD1C5</item>
+        <item name="colorOnSecondary">@color/fg_navy</item>
+        <item name="colorSecondaryContainer">@color/fg_teal</item>
+        <item name="colorOnSecondaryContainer">@color/fg_white</item>
+
+        <item name="colorTertiary">@color/fg_coral</item>
+        <item name="colorOnTertiary">@color/fg_navy</item>
+
+        <item name="android:colorBackground">#0F172A</item>
+        <item name="colorSurface">#172554</item>
+        <item name="colorOnSurface">@color/fg_cream</item>
+        <item name="android:statusBarColor">#0F172A</item>
+    </style>
+</resources>

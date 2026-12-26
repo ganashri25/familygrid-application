@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.FamilyGrid" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/fg_navy</item>
+        <item name="colorOnPrimary">@color/fg_white</item>
+        <item name="colorPrimaryContainer">@color/fg_teal_container</item>
+        <item name="colorOnPrimaryContainer">@color/fg_navy</item>
+
+        <item name="colorSecondary">@color/fg_teal</item>
+        <item name="colorOnSecondary">@color/fg_white</item>
+        <item name="colorSecondaryContainer">@color/fg_teal_container</item>
+        <item name="colorOnSecondaryContainer">@color/fg_teal</item>
+
+        <item name="colorTertiary">@color/fg_coral</item>
+        <item name="colorOnTertiary">@color/fg_white</item>
+
+        <item name="android:colorBackground">@color/fg_cream</item>
+        <item name="colorSurface">@color/fg_white</item>
+        <item name="colorOnSurface">@color/fg_navy</item>
+        <item name="colorSurfaceVariant">@color/fg_cream</item>
+        <item name="colorOnSurfaceVariant">@color/fg_text_secondary</item>
+        <item name="colorOutline">@color/fg_divider</item>
+        <item name="colorError">@color/fg_coral</item>
+
+        <item name="android:statusBarColor">@color/fg_navy</item>
+        <item name="android:navigationBarColor">@color/fg_white</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+
+    <style name="Widget.FamilyGrid.Card" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardBackgroundColor">@color/fg_white</item>
+        <item name="cardCornerRadius">18dp</item>
+        <item name="cardElevation">1dp</item>
+        <item name="strokeColor">@color/fg_divider</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+
+    <style name="Widget.FamilyGrid.Button.Teal" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/fg_teal</item>
+        <item name="android:textColor">@color/fg_white</item>
+        <item name="cornerRadius">14dp</item>
+    </style>
+
+    <style name="Widget.FamilyGrid.BottomNav" parent="Widget.Material3.BottomNavigationView">
+        <item name="android:background">@color/fg_white</item>
+        <item name="itemIconTint">@color/bottom_nav_tint</item>
+        <item name="itemTextColor">@color/bottom_nav_tint</item>
+        <item name="itemActiveIndicatorStyle">@style/Widget.FamilyGrid.NavIndicator</item>
+        <item name="elevation">8dp</item>
+    </style>
+
+    <style name="Widget.FamilyGrid.NavIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/fg_teal_container</item>
+    </style>
+
+    <style name="Theme.FamilyGrid.Splash" parent="Theme.FamilyGrid">
+        <item name="android:windowBackground">@color/fg_navy</item>
+        <item name="android:statusBarColor">@color/fg_navy</item>
+        <item name="android:navigationBarColor">@color/fg_navy</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+</resources>

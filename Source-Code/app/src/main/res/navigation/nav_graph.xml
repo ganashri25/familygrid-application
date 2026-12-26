@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/dashboardFragment">
+
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="com.familygrid.app.ui.dashboard.DashboardFragment"
+        android:label="@string/nav_dashboard" />
+
+    <fragment
+        android:id="@+id/familyFragment"
+        android:name="com.familygrid.app.ui.family.FamilyFragment"
+        android:label="@string/nav_family" />
+
+    <fragment
+        android:id="@+id/addMemberFragment"
+        android:name="com.familygrid.app.ui.family.AddMemberFragment"
+        android:label="@string/add_member" />
+
+    <fragment
+        android:id="@+id/memberProfileFragment"
+        android:name="com.familygrid.app.ui.family.MemberProfileFragment"
+        android:label="@string/view_member" />
+
+    <fragment
+        android:id="@+id/brandsFragment"
+        android:name="com.familygrid.app.ui.brands.BrandsFragment"
+        android:label="@string/nav_brands" />
+
+    <fragment
+        android:id="@+id/measurementsFragment"
+        android:name="com.familygrid.app.ui.measurements.MeasurementsFragment"
+        android:label="@string/nav_measurements" />
+
+    <fragment
+        android:id="@+id/addEditMeasurementFragment"
+        android:name="com.familygrid.app.ui.measurements.AddEditMeasurementFragment"
+        android:label="@string/action_add_measurement" />
+
+    <fragment
+        android:id="@+id/brandSizesFragment"
+        android:name="com.familygrid.app.ui.sizes.BrandSizesFragment"
+        android:label="@string/nav_sizes" />
+
+    <fragment
+        android:id="@+id/purchasesFragment"
+        android:name="com.familygrid.app.ui.purchases.PurchasesFragment"
+        android:label="@string/metric_purchases" />
+
+    <fragment
+        android:id="@+id/searchFragment"
+        android:name="com.familygrid.app.ui.search.SearchFragment"
+        android:label="Search &amp; Filter" />
+
+    <fragment
+        android:id="@+id/notesFragment"
+        android:name="com.familygrid.app.ui.notes.NotesFragment"
+        android:label="Notes" />
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.familygrid.app.ui.settings.SettingsFragment"
+        android:label="Settings" />
+
+    <fragment
+        android:id="@+id/eventsFragment"
+        android:name="com.familygrid.app.ui.events.EventsFragment"
+        android:label="@string/nav_events" />
+
+    <fragment
+        android:id="@+id/tasksFragment"
+        android:name="com.familygrid.app.ui.tasks.TasksFragment"
+        android:label="@string/nav_tasks" />
+
+</navigation>

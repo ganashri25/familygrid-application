@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FamilyGrid</string>
+    <string name="app_tagline">Save family clothing sizes by brand</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_family">Family</string>
+    <string name="nav_events">Events</string>
+    <string name="nav_tasks">Tasks</string>
+    <string name="nav_brands">Brands</string>
+    <string name="nav_measurements">Measurements</string>
+    <string name="nav_sizes">Brand Sizes</string>
+
+    <string name="metric_members">Family Members</string>
+    <string name="metric_brands">Brands</string>
+    <string name="metric_measurements">Measurements</string>
+    <string name="metric_purchases">Recent Purchases</string>
+    <string name="quick_actions_title">Quick Actions</string>
+    <string name="action_add_member">Add Member</string>
+    <string name="action_add_measurement">Add Measurement</string>
+    <string name="action_add_brand">Add Brand</string>
+    <string name="action_add_size">Add Size</string>
+    <string name="recent_purchases_title">Recent Purchases</string>
+    <string name="recent_purchases_empty">No purchases recorded yet. Sync with the backend or add sizes and brands to get started.</string>
+    <string name="placeholder_brands">Manage your private family clothing &amp; footwear brands here.</string>
+    <string name="placeholder_measurements">Record height, chest, waist, hip, shoulder, sleeve, inseam, and foot length per member.</string>
+    <string name="placeholder_sizes">Save clothing &amp; shoe sizes by brand for every family member.</string>
+
+    <string name="login_title">Welcome Back</string>
+    <string name="login_subtitle">Sign in to manage your family’s clothing sizes by brand.</string>
+    <string name="hint_login_email">Email address</string>
+    <string name="hint_mobile">Mobile number</string>
+    <string name="hint_login_password">Password</string>
+    <string name="hint_confirm_password">Confirm password</string>
+    <string name="action_sign_in">Login</string>
+    <string name="action_forgot_password">Forgot Password?</string>
+    <string name="action_signup">Create Account</string>
+    <string name="action_send_reset">Send Reset Link</string>
+    <string name="label_no_account">New to FamilyGrid?</string>
+    <string name="label_have_account">Already have an account?</string>
+    <string name="action_back_to_login">Login</string>
+    <string name="signup_title">Create Account</string>
+    <string name="signup_subtitle">Start saving family clothing sizes by brand.</string>
+    <string name="forgot_password_title">Reset Password</string>
+    <string name="forgot_password_subtitle">Enter your registered email address to receive reset instructions.</string>
+    <string name="error_invalid_email">Please enter a valid email address</string>
+    <string name="error_invalid_password">Password must be at least 6 characters</string>
+    <string name="error_password_mismatch">Passwords do not match</string>
+    <string name="error_invalid_name">Please enter your full name</string>
+    <string name="error_invalid_mobile">Please enter a valid mobile number (10–15 digits)</string>
+    <string name="error_no_internet">No internet connection detected. Please check your network and try again.</string>
+    <string name="error_network_unreachable">Cannot reach the FamilyGrid Python backend. Make sure backend/app.py is running on port 5000.</string>
+    <string name="action_logout">Logout</string>
+    <string name="msg_logging_in">Signing in…</string>
+    <string name="msg_creating_account">Creating account…</string>
+    <string name="msg_sending_reset">Sending reset instructions…</string>
+
+    <string name="dashboard_title">Welcome to FamilyGrid</string>
+    <string name="dashboard_subtitle">Save family clothing sizes by brand • Offline-first &amp; API-ready</string>
+    <string name="metric_events">Shared Events</string>
+    <string name="metric_pending_tasks">Pending Tasks</string>
+    <string name="sync_section_title">Cloud Sync (API-Ready)</string>
+    <string name="sync_default_status">Local Room database active. Ready to sync when backend API is connected.</string>
+    <string name="action_sync_now">Sync Now</string>
+
+    <string name="add_member">Add Member</string>
+    <string name="add_event">Add Event</string>
+    <string name="add_task">Add Task</string>
+    <string name="action_save">Save</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_delete">Delete</string>
+    <string name="edit_member">Edit Member</string>
+    <string name="view_member">Member Details</string>
+    <string name="confirm_delete_title">Delete Member</string>
+
+    <string name="empty_members">No family members yet. Tap + to add someone.</string>
+    <string name="empty_events">No shared events yet. Tap + to schedule one.</string>
+    <string name="empty_tasks">No tasks yet. Tap + to add a household task.</string>
+
+    <string name="hint_full_name">Full name</string>
+    <string name="hint_relationship">Relationship (e.g. Parent, Child, Spouse)</string>
+    <string name="hint_age_or_dob">Age / Date of Birth (optional)</string>
+    <string name="hint_notes">Notes (optional)</string>
+    <string name="hint_role">Role (e.g. Parent, Child)</string>
+    <string name="hint_phone">Phone (optional)</string>
+    <string name="hint_email">Email (optional)</string>
+    <string name="hint_event_title">Event title</string>
+    <string name="hint_event_date">Date &amp; time (e.g. Fri, 6:00 PM)</string>
+    <string name="hint_event_location">Location (optional)</string>
+    <string name="hint_event_notes">Notes (optional)</string>
+    <string name="hint_task_title">Task title</string>
+    <string name="hint_task_assignee">Assigned to (optional)</string>
+    <string name="hint_task_due">Due (e.g. Today, Tomorrow)</string>
+</resources>

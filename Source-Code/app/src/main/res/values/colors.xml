@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- FamilyGrid Brand Palette -->
+    <color name="fg_navy">#172554</color>
+    <color name="fg_navy_light">#243A7A</color>
+    <color name="fg_navy_container">#DCE3F9</color>
+
+    <color name="fg_teal">#0F766E</color>
+    <color name="fg_teal_light">#14948A</color>
+    <color name="fg_teal_container">#CCF2EE</color>
+
+    <color name="fg_coral">#F97360</color>
+    <color name="fg_coral_light">#FFE5E0</color>
+
+    <color name="fg_cream">#FFF7ED</color>
+    <color name="fg_white">#FFFFFF</color>
+
+    <!-- Semantic Roles -->
+    <color name="fg_primary">@color/fg_navy</color>
+    <color name="fg_on_primary">@color/fg_white</color>
+    <color name="fg_primary_container">@color/fg_teal_container</color>
+    <color name="fg_on_primary_container">@color/fg_navy</color>
+
+    <color name="fg_secondary">@color/fg_teal</color>
+    <color name="fg_accent">@color/fg_coral</color>
+    <color name="fg_surface">@color/fg_cream</color>
+    <color name="fg_card">@color/fg_white</color>
+    <color name="fg_text_primary">@color/fg_navy</color>
+    <color name="fg_text_secondary">#475569</color>
+    <color name="fg_divider">#EFE2D3</color>
+    <color name="fg_error">#DC2626</color>
+    <color name="fg_nav_inactive">#64748B</color>
+</resources>
