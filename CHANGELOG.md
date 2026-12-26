@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [b64d39b] - 2026-12-26 08:33:50 IST
+
+- **Progression**: `None (Initial Commit)` --> `b64d39b`
+- **Old Commit Hash**: `None (Initial Commit)`
+- **New Commit Hash**: `b64d39b`
+- **Timestamp (IST)**: `2026-12-26 08:33:50 IST`
+- **Commit Message**: `Frist commit`
+
+### Progression Summary
+Flattened the Common-Template repository contents into the familygrid/ root and removed the nested Common-Template/.git directory.
+Recorded the baseline repository layout including Source-Code/, apk/, assets/, setup/, opencode.json, PROMPT.md, README.md, .gitignore, and CHANGELOG.md.
+Verified agent wiring paths exist at root (setup/AGENTS.md, setup/COMMIT_COMMAND.md, SKILL.md, update_changelog.py, opencode.json, and keylogger logs/.gitkeep).
+
+### Keylogger Report
+No .log session files exist in setup/keylogger/Windows/logs/ yet (only .gitkeep is present).
+This baseline commit was prepared from the template audit and flattening step rather than a logged coding session.
+Once the Windows keylogger is built and started with run.ps1, future commits will compare against the newest .log file.
+
+---
+
 ## [a2b4a70] - 2026-12-10 23:51:22 IST
 
 - **Progression**: `a46535e` --> `57bde24` --> `a2b4a70`
